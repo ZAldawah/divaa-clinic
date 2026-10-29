@@ -24,6 +24,14 @@ em {font-weight:400;}
 p {max-width:65ch;}
 .content-width {width:min(1120px,calc(100% - 48px));margin-inline:auto;}
 .section-space {padding-block:72px;}
+.privacy-copy {max-width:72ch;margin-top:36px;}
+.privacy-copy h2 {font-size:clamp(24px,3vw,32px);margin-top:36px;margin-bottom:12px;}
+.privacy-copy p+p {margin-top:16px;}
+.privacy-safety-note {font-size:14px;color:var(--color-muted);margin:0 auto 24px;}
+.public-notice {border-top:1px solid var(--color-border);background:var(--color-canvas);padding:12px 0;color:var(--color-muted);font-size:12px;line-height:1.45}
+.public-notice .content-width {display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px}
+.public-notice strong {color:var(--color-text)}
+.public-notice-status {border-left:1px solid var(--color-border);padding-left:14px}
 .eyebrow {font:600 12px/1.5 var(--font-body);text-transform:uppercase;letter-spacing:.15em;margin-bottom:20px;}
 .button {display:inline-flex;align-items:center;justify-content:center;gap:22px;min-height:48px;padding:13px 23px;background:var(--color-text);color:#fff;border:1px solid var(--color-text);border-radius:50px;text-decoration:none;font-size:14px;font-weight:600;line-height:1.5;}
 .button:hover {background:#3d3c39;}
