@@ -1,0 +1,73 @@
+.cardLabel {
+  flex: 1;
+  column-gap: 10px;
+}
+
+.price {
+  flex: none;
+  margin-inline-end: auto;
+  color: var(--color-muted);
+  font-size: 1rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.reviews {
+  background: var(--color-editorial-warm);
+}
+
+.reviewGrid {
+  display: grid;
+  gap: 24px;
+}
+
+.reviewGrid figure {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin: 0;
+  padding-top: 20px;
+  border-top: 1px solid var(--color-border);
+}
+
+.reviewGrid blockquote {
+  margin: 0;
+  font: 400 clamp(1.25rem, 1.8vw, 1.5rem) / 1.4 var(--font-display);
+  text-wrap: pretty;
+}
+
+.reviewGrid figcaption {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: auto;
+  color: var(--color-muted);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.reviewGrid figcaption span {
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+}
+
+.reviewLink {
+  justify-self: start;
+}
+
+@media (min-width: 48rem) {
+  .reviewGrid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 36px 32px;
+  }
+
+  .reviewHeading {
+    grid-column: span 2;
+  }
+
+  .reviewLink {
+    grid-area: 1 / 3;
+    place-self: center end;
+  }
+}
